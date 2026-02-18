@@ -1,12 +1,7 @@
 import { motion } from 'framer-motion';
 import { ChevronLeft, Info } from 'lucide-react';
 
-interface ChallengeHeaderProps {
-  currentDay: number;
-  totalDays: number;
-}
-
-export const ChallengeHeader = ({ currentDay, totalDays }: ChallengeHeaderProps) => {
+export const ChallengeHeader = ({ currentDay, totalDays }) => {
   return (
     <motion.div
       initial={{ y: -10, opacity: 0 }}

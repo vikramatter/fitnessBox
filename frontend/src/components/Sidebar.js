@@ -1,13 +1,7 @@
 import { motion } from 'framer-motion';
 import { Check, Lock } from 'lucide-react';
-import { Day } from '../data/mockData';
 
-interface SidebarProps {
-  days: Day[];
-  currentDay: number;
-}
-
-export const Sidebar = ({ days, currentDay }: SidebarProps) => {
+export const Sidebar = ({ days, currentDay }) => {
   return (
     <div className="w-56 bg-secondary/30 border-r border-border p-4 space-y-2" data-testid="sidebar">
       {days.map((day, index) => (

@@ -1,13 +1,7 @@
 import { motion } from 'framer-motion';
 import { MessageCircle, MoreHorizontal, Pin } from 'lucide-react';
-import { Post } from '../data/mockData';
 
-interface FeedCardProps {
-  post: Post;
-  index: number;
-}
-
-export const FeedCard = ({ post, index }: FeedCardProps) => {
+export const FeedCard = ({ post, index }) => {
   return (
     <motion.div
       initial={{ y: 20, opacity: 0 }}
