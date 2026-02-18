@@ -1,23 +1,4 @@
-export interface Day {
-  id: number;
-  day: number;
-  isCompleted: boolean;
-  isLocked: boolean;
-}
-
-export interface Post {
-  id: string;
-  author: string;
-  avatar: string;
-  timestamp: string;
-  content: string;
-  image?: string;
-  likes: number;
-  comments: number;
-  isPinned?: boolean;
-}
-
-export const days: Day[] = [
+export const days = [
   { id: 1, day: 1, isCompleted: true, isLocked: false },
   { id: 2, day: 2, isCompleted: false, isLocked: true },
   { id: 3, day: 3, isCompleted: false, isLocked: true },
@@ -29,7 +10,7 @@ export const days: Day[] = [
   { id: 9, day: 9, isCompleted: false, isLocked: true },
 ];
 
-export const posts: Post[] = [
+export const posts = [
   {
     id: '1',
     author: 'Ashraf Idrishi',
