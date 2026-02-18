@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ThumbsUp, MessageCircle, MoreHorizontal, Pin } from 'lucide-react';
+import { MessageCircle, MoreHorizontal, Pin } from 'lucide-react';
 import { Post } from '../data/mockData';
 
 interface FeedCardProps {
