@@ -1,70 +1,123 @@
-# Getting Started with Create React App
+# BackstagePass UI
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, animated fitness challenge UI built with React, TypeScript, Tailwind CSS, Framer Motion, and Shadcn/UI.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- 🎨 **Beautiful Design**: Clean, modern interface with white/black theme and mint green accents
+- 🌙 **Dark Mode**: Toggle between light and dark themes with smooth transitions
+- ✨ **Smooth Animations**: Framer Motion powered animations throughout
+- 🎉 **Confetti Effects**: Celebration animations on submission banner
+- 🔒 **Locked States**: Sidebar days with blur effect for locked content
+- 📱 **Responsive**: Desktop-first design that adapts to mobile
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React 19** - UI framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **Framer Motion** - Animations
+- **Shadcn/UI** - Component library
+- **Canvas Confetti** - Confetti effects
+- **Lucide React** - Icons
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Install dependencies
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+yarn install
+```
 
-### `npm run build`
+### Run development server
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+yarn start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The app will open at [http://localhost:3000](http://localhost:3000)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Build for production
 
-### `npm run eject`
+```bash
+yarn build
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Project Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── components/
+│   ├── TopBar.tsx          # Header with logo, theme toggle, user info
+│   ├── ChallengeHeader.tsx # Day navigation header
+│   ├── Sidebar.tsx         # Day selector with locked/completed states
+│   ├── SubmissionBanner.tsx # Celebration banner with confetti
+│   ├── FeedCard.tsx        # Post card component
+│   ├── ParticipantSection.tsx # Participant count section
+│   └── ThemeToggle.tsx     # Light/dark mode toggle
+├── data/
+│   └── mockData.ts        # Mock data for posts and days
+├── App.tsx               # Main app component
+├── index.tsx            # Entry point
+└── index.css            # Global styles and theme variables
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Design System
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Colors
 
-## Learn More
+- **Primary**: Black (#0a0a0a) / White (#ffffff)
+- **Accent**: Mint Green (#E6F6EB)
+- **Background**: White / Dark Gray
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Typography
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **Font**: Inter (Google Fonts)
+- **Weight**: 400 (Regular)
 
-### Code Splitting
+### Animations
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Smooth transitions on all interactive elements
+- Spring animations for toggles and scales
+- Entrance animations with stagger effects
+- Hover states with scale and color changes
 
-### Analyzing the Bundle Size
+## Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Vercel (Recommended)
 
-### Making a Progressive Web App
+1. Push your code to GitHub
+2. Import project in Vercel
+3. Vercel will auto-detect Create React App settings
+4. Deploy!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Build Command
+```bash
+yarn build
+```
 
-### Advanced Configuration
+### Output Directory
+```
+build/
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Customization
 
-### Deployment
+### Theme Colors
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Edit `/src/index.css` to customize the color scheme:
 
-### `npm run build` fails to minify
+```css
+:root {
+  --accent: 142 65% 92%; /* Mint green */
+  /* Add your custom colors */
+}
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Mock Data
+
+Edit `/src/data/mockData.ts` to customize posts, days, and participants.
+
+## License
+
+MIT
