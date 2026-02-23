@@ -1,6 +1,7 @@
 {
   "name": "@backstagepass/ui",
   "version": "1.0.0",
+  "type": "module",
   "description": "BackstagePass UI Component Library",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
